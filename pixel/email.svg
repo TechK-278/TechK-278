@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="56" viewBox="0 0 177 56" role="img">
+<title>Email</title>
+<path fill="#421e34" stroke="#ff8fab" stroke-width="4" d="M9 2H168V8H175V48H168V54H9V48H2V8H9Z"/>
+  <g transform="translate(37 28)" stroke="#fff6ff" stroke-width="2.5" fill="none"><path d="M-14 -10H14V10H-14ZM-14 -10L0 2L14 -10"/></g>
+  <text x="64" y="36.5" font-family="monospace" font-size="25" font-weight="bold" fill="#fffaff" letter-spacing=".5">Email</text>
+</svg>

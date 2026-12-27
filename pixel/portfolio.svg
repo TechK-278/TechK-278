@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241" height="56" viewBox="0 0 241 56" role="img">
+<title>Portfolio</title>
+<path fill="#2a1e44" stroke="#be8dff" stroke-width="4" d="M9 2H232V8H239V48H232V54H9V48H2V8H9Z"/>
+  <g transform="translate(37 28)" stroke="#fff6ff" stroke-width="2.5" fill="none"><circle cx="0" cy="0" r="13"/><ellipse cx="0" cy="0" rx="6" ry="13"/><path d="M-12 -5h24m-24 10h24"/></g>
+  <text x="64" y="36.5" font-family="monospace" font-size="25" font-weight="bold" fill="#fffaff" letter-spacing=".5">Portfolio</text>
+</svg>
