@@ -12,16 +12,16 @@
 
 <!-- Technology icons from https://github.com/devicons/devicon -->
 <p align="center">
-  <img width="7%" alt="C++" title="C++" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/cplusplus/cplusplus-original.svg">&nbsp;
-  <img width="7%" alt="Python" title="Python" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg">&nbsp;
-  <img width="7%" alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg">&nbsp;
-  <img width="7%" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg">&nbsp;
-  <img width="7%" alt="React" title="React" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg">&nbsp;
-  <img width="7%" alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg">&nbsp;
-  <img width="7%" alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg">&nbsp;
-  <img width="7%" alt="Git" title="Git" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg">&nbsp;
-  <img width="7%" alt="Flutter" title="Flutter" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/flutter/flutter-original.svg">&nbsp;
-  <img width="7%" alt="Docker" title="Docker" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg">
+  <a><img width="7%" alt="C++" title="C++" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/cplusplus/cplusplus-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="Python" title="Python" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="React" title="React" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="Git" title="Git" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="Flutter" title="Flutter" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/flutter/flutter-original.svg"></a>&nbsp;
+  <a><img width="7%" alt="Docker" title="Docker" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg"></a>
 </p>
 
 <p align="center">
