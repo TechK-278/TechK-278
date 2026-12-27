@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-labelledby="title">
+<title id="title">Krushn Kachhadiya — Software engineering and machine learning</title>
+<defs>
+  <linearGradient id="night" x2="1" y2=".32">
+    <stop stop-color="#090f1c"/><stop offset=".55" stop-color="#0d172a"/><stop offset="1" stop-color="#102340"/>
+  </linearGradient>
+  <radialGradient id="halo">
+    <stop stop-color="#216faa" stop-opacity=".6"/><stop offset="1" stop-color="#122b53" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="glass" x2=".86" y2=".75">
+    <stop stop-color="#176680"/><stop offset=".65" stop-color="#0f354d"/><stop offset="1" stop-color="#164963"/>
+  </linearGradient>
+  <linearGradient id="edge">
+    <stop stop-color="#44c9ce"/><stop offset=".5" stop-color="#94ffeb"/><stop offset="1" stop-color="#53d9ff"/>
+  </linearGradient>
+  <linearGradient id="side">
+    <stop stop-color="#138e9e"/><stop offset=".5" stop-color="#17546e"/><stop offset=".51" stop-color="#0b354b"/><stop offset="1" stop-color="#107284"/>
+  </linearGradient>
+  <pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse">
+    <path d="M0 0L88 44M0 44L88 0" fill="none" stroke="#86b6ea" stroke-width="1" opacity=".16"/>
+    <circle cx="44" cy="22" r="2" fill="#a8d9ff" opacity=".42"/>
+  </pattern>
+  <linearGradient id="fade"><stop offset=".48" stop-color="#000"/><stop offset=".76" stop-color="#fff"/></linearGradient>
+  <mask id="mesh"><rect width="1200" height="296" fill="url(#fade)"/></mask>
+  <path id="plate" d="M-122 -7L-14 -61Q0 -68 14 -61L122 -7Q136 0 122 7L14 61Q0 68 -14 61L-122 7Q-136 0 -122 -7Z"/>
+  <clipPath id="frame"><rect width="1200" height="296" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="296" fill="url(#night)"/>
+  <ellipse cx="977" cy="154" rx="320" ry="240" fill="url(#halo)"/>
+  <rect width="1200" height="296" fill="url(#grid)" mask="url(#mesh)"/>
+  <g fill="none" stroke-linecap="round" stroke-width="2">
+    <path stroke="#589ded" d="M963 136L779 44V18L730 -6M960 200L836 262H748L670 301M1012 150L1160 76V32L1232 -4"/>
+    <path stroke="#66efd7" d="M840 155L748 109M1077 165L1231 242M997 248L1117 308"/>
+    <path stroke="#a59bff" d="M909 166L733 254H645M1005 201L1130 264H1210M1024 90L1104 50V-10"/>
+    <path stroke="#89aef0" stroke-dasharray="5 7" d="M811 210V84M1141 212V101M976 313V-10"/>
+  </g>
+  <g fill="#0d172a" stroke-width="3">
+    <g stroke="#62e7d9"><circle cx="748" cy="109" r="6"/><circle cx="1151" cy="202" r="6"/></g>
+    <g stroke="#83bfff"><circle cx="779" cy="44" r="5"/><circle cx="1160" cy="76" r="5"/><circle cx="836" cy="262" r="5"/></g>
+    <g stroke="#b4aaff"><circle cx="733" cy="254" r="5"/><circle cx="1130" cy="264" r="5"/><circle cx="1104" cy="50" r="5"/></g>
+  </g>
+  <g transform="translate(976 96)" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#plate" y="117" fill="#101c37" stroke="#777cec" stroke-width="2"/>
+    <use xlink:href="#plate" y="106" fill="#2c356e" stroke="#afa3ff" stroke-width="2.5"/>
+    <use xlink:href="#plate" y="95" fill="#111929" opacity=".75"/>
+    <use xlink:href="#plate" y="64" fill="#103767" stroke="#538eff" stroke-width="2"/>
+    <use xlink:href="#plate" y="53" fill="#194a7b" stroke="#83cdff" stroke-width="2.5"/>
+    <use xlink:href="#plate" y="42" fill="#101a2b" opacity=".65"/>
+    <use xlink:href="#plate" y="12" fill="url(#side)" stroke="#4ddace" stroke-width="2"/>
+    <use xlink:href="#plate" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+    <use xlink:href="#plate" transform="scale(.87)" fill="none" stroke="#8cffee" stroke-opacity=".35"/>
+    <path d="M-29 -14L-57 0L-29 14M29 -14L57 0L29 14M13 -24L-13 24" fill="none" stroke="#adffef" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M64 54l11 10-11 10m18 0h15" stroke="#60ecd1" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="73" font-family="monospace" font-weight="bold" font-size="25" letter-spacing="2.5" fill="#69f1d5">TechK-278</text>
+  <text x="58" y="165" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="74" letter-spacing="-3.5" fill="#f6f9ff">Krushn Kachhadiya</text>
+  <text x="63" y="233" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="500" fill="#c6d5eb">Software engineering<tspan fill="#67eed3">   /   </tspan>Machine learning</text>
+</g>
+</svg>
